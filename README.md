@@ -6,7 +6,7 @@ Full guide: https://optimax.devlixar.com/developers
 
 ## Requirements
 
-- PHP 8.1+, Laravel 10, 11 or 12
+- PHP 8.1+, Laravel 10, 11, 12 or 13
 - An Optimax API key (Pro or Premium plan): Dashboard → API keys.
   Each key works for **one website** (www and non-www are the same site); create one key per website.
 
@@ -39,7 +39,7 @@ php artisan optimax:sitemap --resume    # wait for the last crawl and save it
 
 ## Schedule
 
-Laravel 11/12, `routes/console.php`:
+Laravel 11, 12 and 13, `routes/console.php`:
 
 ```php
 use Illuminate\Support\Facades\Schedule;
