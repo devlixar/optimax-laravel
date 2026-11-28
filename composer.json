@@ -1,0 +1,31 @@
+{
+    "name": "devlixar/optimax-laravel",
+    "description": "Generate XML sitemaps for your Laravel site with the Optimax API by Devlixar.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["laravel", "sitemap", "seo", "xml-sitemap", "optimax"],
+    "homepage": "https://optimax.devlixar.com/developers",
+    "require": {
+        "php": "^8.1",
+        "illuminate/support": "^10.0|^11.0|^12.0",
+        "illuminate/http": "^10.0|^11.0|^12.0",
+        "illuminate/console": "^10.0|^11.0|^12.0",
+        "guzzlehttp/guzzle": "^7.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Devlixar\\Optimax\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Devlixar\\Optimax\\OptimaxServiceProvider"
+            ],
+            "aliases": {
+                "Optimax": "Devlixar\\Optimax\\Facades\\Optimax"
+            }
+        }
+    },
+    "minimum-stability": "stable"
+}
